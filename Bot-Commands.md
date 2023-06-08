@@ -1,5 +1,3 @@
-# Bot Commands
-
 The bot has various commands that can be used in the chat. Below is a list of available commands and their usage:
 
 ## General Commands
