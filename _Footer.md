@@ -1,0 +1,1 @@
+- List of commands [https://github.com/tannerdino/tannerdinobot/wiki/Bot-Commands](here).
