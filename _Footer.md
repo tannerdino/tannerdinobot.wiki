@@ -1,1 +1,1 @@
-- List of commands [https://github.com/tannerdino/tannerdinobot/wiki/Bot-Commands](here).
+- List of commands: [here](https://github.com/tannerdino/tannerdinobot/wiki/Bot-Commands).
