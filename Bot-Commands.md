@@ -10,6 +10,7 @@ The bot has various commands that can be used in the chat. Below is a list of av
 - `!kc <sourceName>`: Count for a specific source.
 - `!loot`: Total loot gained. Only shows items permitted in `src\commands\loot-tracker\permitted-obj.js`.
 - `!loot <query>`: Loot information for a specific query. Query can either be `objectId` (item ID), or `sourceName`.
+- `!lootall <sourceName>`: Counts for every loot drop at a specific monster.
 - `!last <objectName>`: Display the last recorded loot for a specific object name.
 - `!realkc`: Estimated counts for Hill Giant, Moss Giant, Obor, and Bryophyta.
 - `!streamloot`: Loot gained since stream start.
